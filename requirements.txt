@@ -1,0 +1,11 @@
+# Azure AI Inference SDK for accessing Azure AI Foundry models
+azure-ai-inference>=1.0.0
+
+# Azure core libraries for authentication
+azure-core>=1.29.0
+
+# Optional: For environment variable management
+python-dotenv>=1.0.0
+
+# Optional: For enhanced type checking during development
+typing-extensions>=4.8.0
