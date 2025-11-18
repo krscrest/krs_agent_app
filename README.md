@@ -9,7 +9,9 @@ This repository includes a comprehensive Python sample demonstrating how to use 
 
 - **[Quick Start Guide](QUICKSTART.md)** - Get started in 5 minutes
 - **[Complete Guide](AZURE_ANTHROPIC_GUIDE.md)** - Comprehensive documentation with examples
-- **[Sample Code](azure_anthropic_sonnet_sample.py)** - Full working examples
+- **[Architecture Overview](ARCHITECTURE.md)** - System architecture and data flow diagrams
+- **[Sample Code](azure_anthropic_sonnet_sample.py)** - Full working examples with 5 use cases
+- **[Simple Example](simple_example.py)** - Minimal example to test your setup
 
 ### 🚀 Quick Start
 
@@ -26,7 +28,11 @@ This repository includes a comprehensive Python sample demonstrating how to use 
 
 3. Run the sample:
    ```bash
+   # Run the full sample with all examples
    python azure_anthropic_sonnet_sample.py
+   
+   # Or run the simple example for quick testing
+   python simple_example.py
    ```
 
 ### 📖 What's Included
@@ -39,8 +45,18 @@ This repository includes a comprehensive Python sample demonstrating how to use 
 
 ### 🔗 Key Files
 
+#### Python Code
 - `azure_anthropic_sonnet_sample.py` - Main sample with 5 working examples
-- `requirements.txt` - Python dependencies
-- `AZURE_ANTHROPIC_GUIDE.md` - Complete documentation
+- `simple_example.py` - Minimal example for quick testing
+- `test_azure_anthropic_sample.py` - Unit tests
+
+#### Documentation
+- `AZURE_ANTHROPIC_GUIDE.md` - Complete documentation (400+ lines)
 - `QUICKSTART.md` - Quick start guide
+- `ARCHITECTURE.md` - Architecture diagrams and system flow
+- `README.md` - This file
+
+#### Configuration
+- `requirements.txt` - Python dependencies
 - `.env.example` - Environment variable template
+- `.gitignore` - Git ignore rules
